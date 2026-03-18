@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langchain
+langgraph
+langchain-groq
+streamlit
+pdfplumber
+scikit-learn
+pandas
+python-dotenv
+kaggle
+python-multipart
